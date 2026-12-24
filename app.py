@@ -127,7 +127,7 @@ else:
 
 dw_per_mu = dw_q_zmax / mu if mu != 0 else 0.0
 
-st.markdown("### *.* النتيجة النهائية")
+st.markdown("### ^.^ النتيجة النهائية")
 st.success(
     f"### Absorbed Dose at z_max [ D_w,Q(z_max) ] = **{dw_q_zmax:.4f} Gy** "
     f"(`{dw_per_mu * 100:.4f}` cGy/MU)"
