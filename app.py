@@ -3,6 +3,20 @@
 import streamlit as st
 
 st.set_page_config(page_title="Thamer Calculator the Dosimeter >.<", layout="wide")
+import streamlit.components.v1 as components
+
+GTM_ID = "GTM-N8XHHZ77"
+components.html(
+    f"""
+    <script async src="https://www.googletagmanager.com/gtm.js?id={GTM_ID}"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){{dataLayer.push(arguments);}}
+      gtag('js', new Date());
+    </script>
+    """,
+    height=0,
+)
 
 st.title("Thamer Calculator the Dosimeter - TRS-398 Worksheet (Photon Beam)")
 st.markdown("a good thing to help the physicists in their work ^.^")
